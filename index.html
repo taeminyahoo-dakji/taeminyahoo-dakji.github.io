@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <meta name="description" content="포인트자동차는 화물차·중장비 블랙박스, 후방카메라, 지게차 안전라인 출장설치 전문입니다. 청주·충청권 중심, 전국 출장 가능.">
+  <meta name="description" content="청주 포인트자동차. 화물차·중장비 블랙박스, 후방카메라, 안전라인을 전국 어디든 단 한 대부터 출장 시공합니다. 출장비 장착비 포함, 1년 무상 AS(고객 과실·사고 제외).">
   <meta name="keywords" content="포인트자동차, 청주 화물차 블랙박스, 4채널 AI 블랙박스, 중장비 후방카메라, 살수차 블랙박스, 지게차 안전라인, 청주 출장 장착">
   <meta name="author" content="포인트자동차">
   <meta name="robots" content="index, follow">
@@ -21,7 +21,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="포인트자동차">
   <meta property="og:title" content="포인트자동차 | 청주 화물차·중장비 블랙박스·후방카메라">
-  <meta property="og:description" content="포인트자동차는 화물차·중장비 블랙박스, 후방카메라, 지게차 안전라인 출장설치 전문입니다. 청주·충청권 중심, 전국 출장 가능.">
+  <meta property="og:description" content="청주 포인트자동차. 화물차·중장비 블랙박스, 후방카메라, 안전라인을 전국 어디든 단 한 대부터 출장 시공합니다. 출장비 장착비 포함, 1년 무상 AS(고객 과실·사고 제외).">
   <meta property="og:url" content="https://taeminyahoo-dakji.github.io/">
   <meta property="og:image" content="https://taeminyahoo-dakji.github.io/img/case-field.jpg">
   <meta property="og:image:alt" content="포인트자동차 현장 출장 시공 사례">
@@ -29,14 +29,15 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="포인트자동차 | 청주 화물차·중장비 블랙박스·후방카메라">
-  <meta name="twitter:description" content="포인트자동차는 화물차·중장비 블랙박스, 후방카메라, 지게차 안전라인 출장설치 전문입니다. 청주·충청권 중심, 전국 출장 가능.">
+  <meta name="twitter:description" content="청주 포인트자동차. 화물차·중장비 블랙박스, 후방카메라, 안전라인을 전국 어디든 단 한 대부터 출장 시공합니다. 출장비 장착비 포함, 1년 무상 AS(고객 과실·사고 제외).">
   <meta name="twitter:image" content="https://taeminyahoo-dakji.github.io/img/case-field.jpg">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
+    "@id": "https://taeminyahoo-dakji.github.io/#business",
     "name": "포인트자동차",
-    "description": "대형 화물차·살수차·덤프·지게차·크레인 4채널 AI 블랙박스, 후방카메라, 안전라인, 경광등 출장 시공 전문",
+    "description": "화물차·중장비 4채널 AI 블랙박스, 후방카메라, 안전라인(레드라인)·경광등 출장 시공. 청주에서 출발해 전국 어디든 단 한 대부터 방문하며, 출장비는 장착비에 포함됩니다. 시공 후 1년간 무상 AS(고객 과실·사고 제외).",
     "url": "https://taeminyahoo-dakji.github.io/",
     "telephone": "+82-10-7738-0369",
     "image": "https://taeminyahoo-dakji.github.io/img/case-field.jpg",
@@ -46,7 +47,11 @@
       "addressRegion": "충북",
       "addressCountry": "KR"
     },
-    "areaServed": "대한민국",
+    "areaServed": [
+      {"@type": "AdministrativeArea", "name": "충청북도 청주시"},
+      {"@type": "AdministrativeArea", "name": "충청권"},
+      {"@type": "Country", "name": "대한민국"}
+    ],
     "sameAs": [
       "https://blog.naver.com/taeminyahoo"
     ]
@@ -616,6 +621,17 @@
       cursor: pointer;
     }
 
+    /* FAQ */
+    details.faq {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+      padding: 12px 14px; margin-bottom: 8px;
+    }
+    details.faq summary { font-size: 14.5px; font-weight: 700; cursor: pointer; list-style: none; }
+    details.faq summary::-webkit-details-marker { display: none; }
+    details.faq summary::after { content: '+'; float: right; color: var(--accent-strong); font-weight: 800; }
+    details.faq[open] summary::after { content: '\2013'; }
+    details.faq p { margin-top: 8px; font-size: 13.5px; color: var(--text-muted); }
+
     /* Page Footer */
     .page-footer {
       margin-top: 6px; padding-top: 16px; padding-bottom: calc(84px + env(safe-area-inset-bottom));
@@ -687,13 +703,13 @@
           </svg>
           POINT AUTO
         </div>
-        <span class="badge-pill">충청권 중심 · 전국 출장 가능</span>
+        <span class="badge-pill">청주 출발 · 전국 어디든 단 한 대부터</span>
       </div>
 
       <h1>현장을 아는 기술,<br><span>포인트자동차</span></h1>
       <p class="hero-desc">
-        대형 화물차·살수차·덤프·지게차·크레인까지.
-        사각지대 없는 4채널 AI 블랙박스와 산업 안전장치를 현장 맞춤으로 직접 시공합니다.
+        앞·뒤·좌·우를 한 화면으로. 화물차·살수차·덤프·지게차에 맞춘
+        4채널 AI 블랙박스와 후방카메라를 현장에서 직접 시공합니다.
       </p>
 
       <div class="hero-actions">
@@ -719,7 +735,7 @@
         </div>
         <div class="stat-box">
           <div class="stat-num">전국</div>
-          <div class="stat-label">충청권 중심·전국 출장</div>
+          <div class="stat-label">단 한 대부터 출장 시공</div>
         </div>
       </div>
     </div>
@@ -730,7 +746,7 @@
     <section>
       <div class="sec-head">
         <h2 class="sec-title">주요 시공 품목</h2>
-        <span class="sec-sub">12V · 24V 전 차종 대응</span>
+        <span class="sec-sub">장비별 전원 사양에 맞춰 구성</span>
       </div>
       <div class="grid-2">
         <article class="card service-card">
@@ -745,7 +761,7 @@
             <p>전·후·좌·우 사각지대를 10.1인치 대화면 모니터로 한눈에 확인. 보행자 인식 같은 기능은 모델에 따라 다르므로 구성 시 확인해 안내드립니다.</p>
             <div class="tag-row">
               <span class="tag">화물차·살수차</span>
-              <span class="tag">어라운드 뷰 대용</span>
+              <span class="tag">4방향 한 화면</span>
             </div>
           </div>
         </article>
@@ -775,10 +791,11 @@
           </div>
           <div>
             <h3>안전라인(레드라인) · 레이더 감지기</h3>
-            <p>중대재해 예방을 위한 지게차·크레인 작업 반경 LED 안전선과 후방 장애물 레이더 경보.</p>
+            <p>지게차·대형 중장비·공항 장비·항만 장비의 작업 반경을 빛으로 표시해 주변 안전 확인을 돕습니다. 장비 부착형과 통로 고정형이 있으며, 후방 장애물 레이더 경보도 함께 구성할 수 있습니다.</p>
             <div class="tag-row">
               <span class="tag">공장·물류센터</span>
               <span class="tag">지게차 안전</span>
+              <span class="tag">공항·항만 장비</span>
             </div>
           </div>
         </article>
@@ -833,7 +850,7 @@
           <div class="promo-body">
             <span class="promo-tag">지게차·물류</span>
             <h3>지게차 안전라인 (레드라인)</h3>
-            <p>작업 반경을 LED 라인으로 표시. 바닥 도색과의 차이, 시공 절차 안내.</p>
+            <p>장비 부착형·통로 고정형 안전라인. 작업 반경을 LED 빛으로 표시합니다. 바닥 도색과의 차이, 시공 절차 안내.</p>
             <span class="promo-cta">자세히 보기 →</span>
           </div>
         </a>
@@ -848,7 +865,7 @@
           <div class="promo-body">
             <span class="promo-tag">중장비</span>
             <h3>중장비·굴착기 후방카메라</h3>
-            <p>24V 전원·진동 환경에 맞춘 배선. 카메라 위치별 장단점과 구성 안내.</p>
+            <p>장비별 전원 사양과 진동 환경에 맞춘 배선. 카메라 위치별 장단점과 구성 안내.</p>
             <span class="promo-cta">자세히 보기 →</span>
           </div>
         </a>
@@ -862,8 +879,8 @@
           </div>
           <div class="promo-body">
             <span class="promo-tag">출장</span>
-            <h3>충청권 중심·전국 출장</h3>
-            <p>충청권을 중심으로 전국 출장이 가능하고, 일정은 협의해 방문합니다. 진행 순서와 미리 보내주시면 좋은 자료 안내.</p>
+            <h3>전국 어디든, 단 한 대부터</h3>
+            <p>거리와 대수 제한 없이 찾아갑니다. 출장비는 장착비에 포함되며, 일정은 협의해 정합니다.</p>
             <span class="promo-cta">자세히 보기 →</span>
           </div>
         </a>
@@ -880,12 +897,12 @@
         <div class="principle-item">
           <div class="principle-num">01 / WIRING</div>
           <h3>주름관 &amp; 방수 커넥터 마감</h3>
-          <p>외부 노출 배선은 콜게이트 주름관으로 감싸 진동·마찰·수분으로 인한 단선과 오작동을 막습니다.</p>
+          <p>외부 노출 배선은 주름관으로 보호하고 방수 커넥터로 연결해 단선과 오작동 위험을 줄입니다.</p>
         </div>
         <div class="principle-item">
           <div class="principle-num">02 / FIELD</div>
           <h3>차고지·현장 직접 출장</h3>
-          <p>운행 일정을 빼기 어려운 화물차와 중장비를 위해 충청권을 중심으로 전국 현장까지 출장 시공합니다. 출장 일정은 협의해 정합니다.</p>
+          <p>운행 일정을 빼기 어려운 화물차와 중장비를 위해 전국 현장으로 직접 찾아갑니다. 출장 일정은 협의해 정합니다.</p>
         </div>
         <div class="principle-item">
           <div class="principle-num">03 / TRUST</div>
@@ -902,18 +919,18 @@
         <span class="sec-sub">현대 메가트럭 5톤 살수차 · 4채널 AI</span>
       </div>
       <div class="gallery-grid">
-        <div class="photo-card" onclick="openLightbox('img/case-4ch.jpg', '10.1인치 4분할 화면 — 전·후·좌·우 사각지대 동시 확인 (27.9V 정상)')">
+        <div class="photo-card" onclick="openLightbox('img/case-4ch.jpg', '10.1인치 4분할 화면 — 전·후·좌·우 4방향 동시 확인 (27.9V 정상)')">
           <img src="img/case-4ch.jpg" alt="4채널 4분할 모니터 화면">
           <div class="photo-cap">
             4채널 4분할 모니터
-            <div class="photo-sub">사각지대 없는 실시간 뷰</div>
+            <div class="photo-sub">앞·뒤·좌·우를 한눈에 확인</div>
           </div>
         </div>
-        <div class="photo-card" onclick="openLightbox('img/case-mirror.jpg', '사이드미러 하단 카메라 — 차체 간섭 없이 깔끔한 측면 화각 확보')">
-          <img src="img/case-mirror.jpg" alt="사이드미러 하단 카메라 장착">
+        <div class="photo-card" onclick="openLightbox('img/case-mirror.jpg', '사이드미러 하단 카메라 장착 위치 — 차체 간섭을 피해 측면 사각지대를 보는 각도로 조정')">
+          <img src="img/case-mirror.jpg" alt="사이드미러 하단 카메라 장착 위치(운전석 미러)">
           <div class="photo-cap">
-            사이드미러 하단 카메라
-            <div class="photo-sub">좌우 측면 사각지대 커버</div>
+            사이드미러 하단 카메라 장착 위치
+            <div class="photo-sub">운전석·조수석 측면 사각지대 보조</div>
           </div>
         </div>
         <div class="photo-card" onclick="openLightbox('img/case-field.jpg', '현장 출장 시공 — 캡 틸팅 후 하부·외부 라인 정밀 작업')">
@@ -923,11 +940,11 @@
             <div class="photo-sub">5톤 살수차 맞춤 세팅</div>
           </div>
         </div>
-        <div class="photo-card" onclick="openLightbox('img/case-wiring.jpg', '실내 순정 라인 배선 — 주름관·흡음 테이프 정리로 잡음 및 단선 예방')">
-          <img src="img/case-wiring.jpg" alt="실내 배선 주름관 마감">
+        <div class="photo-card" onclick="openLightbox('img/case-wiring.jpg', '실내 배선 작업 과정 — 대시보드를 열고 진행한 실내 배선 작업')">
+          <img src="img/case-wiring.jpg" alt="살수차 실내 배선 작업 과정">
           <div class="photo-cap">
-            주름관 안전 배선 마감
-            <div class="photo-sub">진동·수분 완벽 대비</div>
+            보이지 않는 배선까지
+            <div class="photo-sub">대시보드를 열고 진행한 실내 배선 작업</div>
           </div>
         </div>
       </div>
@@ -956,6 +973,16 @@
         </div>
       </a>
       <p class="promo-note">이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    </section>
+
+    <!-- FAQ -->
+    <section>
+      <div class="sec-head">
+        <h2 class="sec-title">자주 묻는 질문</h2>
+      </div>
+      <details class="faq"><summary>출장비는 어떻게 되나요?</summary><p>출장비는 장착비에 포함됩니다. 거리와 대수 제한 없이 단 한 대부터 찾아갑니다.</p></details>
+      <details class="faq"><summary>전원 사양이 다른 장비도 되나요?</summary><p>장비마다 전원 사양이 다릅니다. 시공 전에 전압을 확인하고 맞는 제품과 부품으로 구성합니다.</p></details>
+      <details class="faq"><summary>AS는 어떻게 되나요?</summary><p>시공 후 1년간 무상 AS를 제공합니다. 이 기간에는 재방문 출장비와 부품값도 받지 않습니다. 단, 고객 과실이나 사고로 인한 고장·파손은 유상이며, 1년이 지난 뒤에는 유상으로 진행됩니다.</p></details>
     </section>
 
     <!-- Contact & Channels -->
@@ -1012,7 +1039,7 @@
         <div class="info-row">
           <div class="info-left">
             <div class="info-label">출장 시공 거점</div>
-            <div class="info-val">청주·충청권 중심 / 전국 출장 시공 가능 (별도 매장 없이 현장 방문 시공)</div>
+            <div class="info-val">청주 거점 현장 출장 시공 · 전국 어디든 단 한 대부터</div>
           </div>
         </div>
       </div>
@@ -1020,8 +1047,8 @@
 
     <footer class="page-footer">
       <p><b style="color:var(--text)">포인트자동차</b> · 대형 화물차·건설기계 안전장치 시공<br>
-      사업자 상호: <b style="color:var(--text)">포인트자동차</b> · 출장 시공 거점 충북 청주 · ☎ <a href="tel:01077380369">010-7738-0369</a><br>
-      충청권 중심 · 전국 출장 가능 (출장 일정 협의) · 견적서·세금계산서 발행 가능</p>
+      사업자 상호: <b style="color:var(--text)">포인트자동차</b> · 출장 시공 거점: 청주 거점 현장 출장 시공 · ☎ <a href="tel:01077380369">010-7738-0369</a><br>
+      청주·충청권을 비롯한 전국 출장 · 단 한 대부터 · 출장비 장착비 포함 · 견적서·세금계산서 발행</p>
       <p><a href="https://blog.naver.com/taeminyahoo" target="_blank" rel="noopener">블로그</a> · <a href="https://open.kakao.com/o/sRaV7f1i" target="_blank" rel="noopener noreferrer">카카오톡 1:1 상담</a></p>
     </footer>
   </main>
